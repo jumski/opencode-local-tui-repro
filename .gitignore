@@ -1,0 +1,6 @@
+logs/
+.tmp/
+consumer/.opencode/package.json
+consumer/.opencode/package-lock.json
+consumer/.opencode/bun.lock
+consumer/.opencode/node_modules/

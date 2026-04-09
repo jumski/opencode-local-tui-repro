@@ -1,0 +1,13 @@
+{
+  "name": "opencode-local-tui-repro-plugin",
+  "version": "0.0.0",
+  "type": "module",
+  "private": true,
+  "main": "./index.ts",
+  "exports": {
+    "./tui": "./src/tui/index.tsx"
+  },
+  "oc-plugin": [
+    "tui"
+  ]
+}
