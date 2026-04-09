@@ -5,9 +5,29 @@
   "private": true,
   "main": "./index.ts",
   "exports": {
+    "./server": "./src/server/index.ts",
     "./tui": "./src/tui/index.tsx"
   },
   "oc-plugin": [
+    "server",
     "tui"
-  ]
+  ],
+  "scripts": {
+    "typecheck": "bunx tsc --noEmit",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "@opencode-ai/plugin": "latest",
+    "@opencode-ai/sdk": "latest",
+    "open": "latest",
+    "zod": "latest"
+  },
+  "devDependencies": {
+    "@opentui/core": "0.1.95",
+    "@opentui/solid": "0.1.95",
+    "@types/bun": "latest",
+    "@types/node": "latest",
+    "solid-js": "1.9.11",
+    "typescript": "^5"
+  }
 }

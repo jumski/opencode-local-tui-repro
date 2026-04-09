@@ -8,6 +8,14 @@ plugin="$root/plugin"
 
 mkdir -p "$cfg" "$root/logs"
 
+cat > "$cfg/opencode.json" <<EOF
+{
+  "plugin": [
+    "$plugin"
+  ]
+}
+EOF
+
 cat > "$cfg/tui.json" <<EOF
 {
   "plugin": [
@@ -16,6 +24,6 @@ cat > "$cfg/tui.json" <<EOF
 }
 EOF
 
-rm -f "$cfg/opencode.json" "$cfg/opencode.jsonc" "$cfg/tui.jsonc"
+rm -f "$cfg/opencode.jsonc" "$cfg/tui.jsonc"
 
-printf 'wrote local tui config pointing at %s\n' "$plugin"
+printf 'wrote local server+tui config pointing at %s\n' "$plugin"
